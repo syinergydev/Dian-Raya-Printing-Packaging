@@ -1,0 +1,456 @@
+[
+ {
+  "name": "Amplop spesial event",
+  "img": "f-webp/products/thumbs/300x300/2025/01/18/8e7b41c9-1f69-44b6-b62b-d8657a4d6429.jpg",
+  "cats": [
+   "Amplop"
+  ],
+  "slug": "amplop-spesial-event",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Amplop/Kop Surat",
+  "img": "f-webp/products/thumbs/300x300/2025/01/20/3c5d20f0-dadc-4af2-a530-31edab15d8e6.jpg",
+  "cats": [
+   "Amplop",
+   "Stationery"
+  ],
+  "slug": "amplop-kop-surat",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Brosur, Katalog dan Flayer",
+  "img": "f-webp/products/thumbs/300x300/2013/09/04/e117b6ae7ee662c016305aa1322c5647.jpg",
+  "cats": [
+   "Brosur"
+  ],
+  "slug": "brosur-katalog-dan-flayer",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Cetak Brosur custom Berkualitas",
+  "img": "f-webp/products/thumbs/300x300/2025/08/22/a19148a9-9388-490c-a940-ef9d4a531f89.png",
+  "cats": [
+   "Brosur",
+   "Stationery"
+  ],
+  "slug": "cetak-brosur-custom-berkualitas",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Jasa Cetak label Surabaya",
+  "img": "f-webp/products/thumbs/300x300/2025/08/22/9ddfee70-fda1-45a4-89cd-ed06b5919b9e.png",
+  "cats": [
+   "Brosur",
+   "Label/Stiker"
+  ],
+  "slug": "jasa-cetak-label-surabaya",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Nota/ Surat Jalan/ Slip Setoran",
+  "img": "f-webp/company/thumbs/300x300/2026/8/27/11564155-7045-4c02-8ea1-2636b7e52227.jpg",
+  "cats": [
+   "Formulir",
+   "Stationery"
+  ],
+  "slug": "nota-surat-jalan-slip-setoran",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Kalender meja dan Kalender Dinding",
+  "img": "f-webp/products/thumbs/300x300/2026/08/15/759ee467-a4e5-42c9-997c-d6eb2d51a45e.jpg",
+  "cats": [
+   "Kalender"
+  ],
+  "slug": "kalender-meja-dan-kalender-dinding",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Kalender Surabaya Berkualitas",
+  "img": "f-webp/products/thumbs/300x300/2025/08/22/95cb9c95-9275-48bb-8014-b3320c1e4a2e.png",
+  "cats": [
+   "Kalender"
+  ],
+  "slug": "kalender-surabaya-berkualitas",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Kalender Meja Custom",
+  "img": "f-webp/product/thumbs/300x300/2026/11/3/dc11b66d-d58b-442c-a5c7-4759e95747c7.jpg",
+  "cats": [
+   "Kalender"
+  ],
+  "slug": "kalender-meja-custom",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Security Check Label",
+  "img": "f-webp/product/thumbs/300x300/2026/11/27/835bf55f-db24-4ddb-9457-7146004c6a53.jpg",
+  "cats": [
+   "Label/Stiker"
+  ],
+  "slug": "security-check-label",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Stiker/ label produk dengan kualitas terbaik",
+  "img": "f-webp/products/thumbs/300x300/2025/01/13/30a237b6-5ed4-4364-b4e2-2d25d8ff073b.jpg",
+  "cats": [
+   "Label/Stiker"
+  ],
+  "slug": "stiker-label-produk-dengan-kualitas-terbaik",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Label dan Etiket/ Handtag",
+  "img": "f-webp/products/thumbs/300x300/2025/01/15/52d81c2b-6852-44e7-bd90-1aa4bbe364e5.jpg",
+  "cats": [
+   "Label/Stiker"
+  ],
+  "slug": "label-dan-etiket-handtag",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Label Barcode dan stiker Barcode",
+  "img": "f-webp/products/thumbs/300x300/2025/01/14/62eccec9-83fe-4014-bcde-27a3e51df0a5.jpg",
+  "cats": [
+   "Label/Stiker"
+  ],
+  "slug": "label-barcode-dan-stiker-barcode",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Jasa Cetak Stiker custom Surabaya",
+  "img": "f-webp/products/thumbs/300x300/2025/08/22/87eacb2d-f0a7-48f3-a12c-3481a38ec4b8.png",
+  "cats": [
+   "Label/Stiker"
+  ],
+  "slug": "jasa-cetak-stiker-custom-surabaya",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Cone Sleeves Custom",
+  "img": "f-webp/product/thumbs/300x300/2026/12/11/eb3e19a4-9db0-47b0-9677-6c94b94f3421.jpg",
+  "cats": [
+   "Packaging"
+  ],
+  "slug": "cone-sleeves-custom",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Cetak box window Natal",
+  "img": "f-webp/product/thumbs/300x300/2026/12/10/7089884e-2ef6-4c39-971f-49444539854b.jpg",
+  "cats": [
+   "Packaging"
+  ],
+  "slug": "cetak-box-window-natal",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Custom Box Cake Natal",
+  "img": "f-webp/product/thumbs/300x300/2026/12/5/d40d0dca-6c9e-4205-aaa7-3aa608020b15.jpg",
+  "cats": [
+   "Packaging"
+  ],
+  "slug": "custom-box-cake-natal",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Kemasan Skincare",
+  "img": "f-webp/product/thumbs/300x300/2026/12/1/bfc1a413-0ca2-4368-be5f-5b46cdf57ae2.jpg",
+  "cats": [
+   "Packaging"
+  ],
+  "slug": "kemasan-skincare",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Packaging / Dus Kosmetik",
+  "img": "f-webp/products/thumbs/300x300/2026/08/11/ecc40818-f98d-4d2d-b118-d6bb804f8367.jpg",
+  "cats": [
+   "Packaging"
+  ],
+  "slug": "packaging-dus-kosmetik",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Custom Cardboard Box",
+  "img": "f-webp/product/thumbs/300x300/2026/11/30/b32c3ff8-d6d3-493c-b689-b2a89db10647.jpeg",
+  "cats": [
+   "Packaging"
+  ],
+  "slug": "custom-cardboard-box",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Packaging Parfum",
+  "img": "f-webp/product/thumbs/300x300/2026/11/9/3a3e8662-529c-4069-a0d1-f6b865382b1c.jpg",
+  "cats": [
+   "Packaging"
+  ],
+  "slug": "packaging-parfum",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Cetak Dus Makanan Ringan",
+  "img": "f-webp/product/thumbs/300x300/2026/11/25/a96d76cd-4641-4e60-9fd9-6b8c8c4641dd.jpeg",
+  "cats": [
+   "Packaging"
+  ],
+  "slug": "cetak-dus-makanan-ringan",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Pembuatan spanduk/ cetak Map/ Folder",
+  "img": "f-webp/products/thumbs/300x300/2014/09/11/7f1cd8fb15e2c0d4c51c668a97c2dbd1.jpg",
+  "cats": [
+   "Packaging"
+  ],
+  "slug": "pembuatan-spanduk-cetak-map-folder",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Box Packaging / Kemasan Snack",
+  "img": "f-webp/company/thumbs/300x300/2026/8/31/43b3fa58-f173-4338-873a-19c743653075.jpg",
+  "cats": [
+   "Packaging"
+  ],
+  "slug": "box-packaging-kemasan-snack",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Packaging Permen",
+  "img": "f-webp/product/thumbs/300x300/2026/11/6/4da43b63-6f4a-4e54-8139-89720a11895a.jpg",
+  "cats": [
+   "Packaging"
+  ],
+  "slug": "packaging-permen",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Jasa Cetak Packaging Custom",
+  "img": "f-webp/products/thumbs/300x300/2025/08/06/443ac120-2862-4aee-a9e1-5727c203fe59.jpg",
+  "cats": [
+   "Packaging"
+  ],
+  "slug": "jasa-cetak-packaging-custom",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Packaging/Dus Elektronik",
+  "img": "f-webp/products/thumbs/300x300/2025/01/18/331391f8-7a31-42de-ad81-46c9f01aa1ed.jpg",
+  "cats": [
+   "Packaging"
+  ],
+  "slug": "packaging-dus-elektronik",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Jasa Cetak Packaging Surabaya Terpercaya",
+  "img": "f-webp/products/thumbs/300x300/2025/08/06/05eb6e72-d196-4151-9386-d13ccdf7e6a7.jpg",
+  "cats": [
+   "Packaging"
+  ],
+  "slug": "jasa-cetak-packaging-surabaya-terpercaya",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Dus Krupuk/Packaging Kerupuk",
+  "img": "f-webp/products/thumbs/300x300/2026/08/10/3ddf4c79-c51f-4bfd-85e5-47187f170000.jpeg",
+  "cats": [
+   "Packaging"
+  ],
+  "slug": "dus-krupuk-packaging-kerupuk",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Dus Roti/Packaging Roti",
+  "img": "f-webp/products/thumbs/300x300/2025/01/18/b1ef78c2-1631-47e3-86e2-40595ec7e8e4.jpg",
+  "cats": [
+   "Packaging"
+  ],
+  "slug": "dus-roti-packaging-roti",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Dus Obat/Packaging Obat",
+  "img": "f-webp/products/thumbs/300x300/2025/01/18/31c02f44-00db-41f4-9afb-86d020ed06e1.jpg",
+  "cats": [
+   "Packaging"
+  ],
+  "slug": "dus-obat-packaging-obat",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "dus roti/Bungkus Kemasan roti Berkualitas Terbaik",
+  "img": "f-webp/company/thumbs/300x300/2026/9/21/e5d76b07-5f6b-4134-8505-d86bb7190c38.webp",
+  "cats": [
+   "Packaging"
+  ],
+  "slug": "dus-roti-bungkus-kemasan-roti-berkualitas-terbaik",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Kotak Nasi Custom",
+  "img": "f-webp/company/thumbs/300x300/2026/9/2/f9fb8407-dd0a-4667-a822-a3c285bbcad4.jpg",
+  "cats": [
+   "Packaging"
+  ],
+  "slug": "kotak-nasi-custom",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Jasa Cetak Packaging / Kotak Kemasan Roti Custom Berbagai Ukuran",
+  "img": "f-webp/products/thumbs/300x300/2026/01/31/46cc2c67-6e20-484c-b61d-07d351513b0d.jpg",
+  "cats": [
+   "Packaging"
+  ],
+  "slug": "jasa-cetak-packaging-kotak-kemasan-roti-custom-berbagai-ukur",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Jasa Cetak Kemasan Murah",
+  "img": "f-webp/products/thumbs/300x300/2025/08/06/e7dd9cce-488a-4a42-b872-7be966bcbe67.jpg",
+  "cats": [
+   "Packaging"
+  ],
+  "slug": "jasa-cetak-kemasan-murah",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Packaging/kemasan, kardus, Box/Innerbox/Outerbox",
+  "img": "f-webp/products/thumbs/300x300/2025/01/14/4f861afb-0bf8-48d7-8bea-21f627e1678d.jpg",
+  "cats": [
+   "Packaging"
+  ],
+  "slug": "packaging-kemasan-kardus-box-innerbox-outerbox",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Paper Bag/Hand Bag/Shopping Bag",
+  "img": "f-webp/products/thumbs/300x300/2026/08/24/95231749-e557-4177-b2b1-969080f7ff98.jpg",
+  "cats": [
+   "PaperBag"
+  ],
+  "slug": "paper-bag-hand-bag-shopping-bag",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Paper Bag/Hand bag berkualitas",
+  "img": "f-webp/products/thumbs/300x300/2025/08/22/2c78c72d-a79b-4e73-9530-692e56d1b935.png",
+  "cats": [
+   "PaperBag"
+  ],
+  "slug": "paper-bag-hand-bag-berkualitas",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Buku Bacaan Majalah, Buletin, Manual book dll",
+  "img": "f-webp/products/thumbs/300x300/2025/01/18/f8891a2a-3581-4397-a8ef-a87baa3d69c2.jpg",
+  "cats": [
+   "Stationery"
+  ],
+  "slug": "buku-bacaan-majalah-buletin-manual-book-dll",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Pembuatan / Cetak block note",
+  "img": "f-webp/products/thumbs/300x300/2025/01/15/60071da9-3d25-40ee-9d44-41e55c5d4510.jpg",
+  "cats": [
+   "Stationery"
+  ],
+  "slug": "pembuatan-cetak-block-note",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Cetak Buku Tulis Sekolah Custom",
+  "img": "f-webp/products/thumbs/300x300/2026/06/03/243b1a2e-28ce-4a9a-8cdd-6af6695720c1.jpeg",
+  "cats": [
+   "Stationery"
+  ],
+  "slug": "cetak-buku-tulis-sekolah-custom",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Pembuatan/Jasa Cetak Buku",
+  "img": "f-webp/products/thumbs/300x300/2025/08/22/214e60a1-3a59-4b49-8a35-68720b4ff110.png",
+  "cats": [
+   "Stationery"
+  ],
+  "slug": "pembuatan-jasa-cetak-buku",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Cetak Buku Tulis Custom",
+  "img": "f-webp/products/thumbs/300x300/2014/09/12/07aed129695b28a3749de6146829a4a4.jpg",
+  "cats": [
+   "Stationery"
+  ],
+  "slug": "cetak-buku-tulis-custom",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "Pembuatan/ Cetak company profile",
+  "img": "f-webp/products/thumbs/300x300/2025/08/22/9a97918e-6b0c-468b-afed-4b00359945ce.jpg",
+  "cats": [
+   "Stationery"
+  ],
+  "slug": "pembuatan-cetak-company-profile",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "name": "ID Card Kantor dan Kartu Nama",
+  "img": "f-webp/products/thumbs/300x300/2025/01/18/c60ed09e-c8b2-477c-90b6-e05e95dfa68a.jpg",
+  "cats": [
+   "Stationery"
+  ],
+  "slug": "id-card-kantor-dan-kartu-nama",
+  "w": 300,
+  "h": 300
+ }
+]
